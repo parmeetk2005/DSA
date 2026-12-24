@@ -756,6 +756,7 @@ This repo is mainly for personal practice, but feel free to explore and suggest 
 | [0048-rotate-image](https://github.com/parmeetk2005/DSA/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/parmeetk2005/DSA/tree/main/0050-powx-n/) | Medium |
 | [0202-happy-number](https://github.com/parmeetk2005/DSA/tree/main/0202-happy-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/parmeetk2005/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0396-rotate-function](https://github.com/parmeetk2005/DSA/tree/main/0396-rotate-function/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/parmeetk2005/DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/parmeetk2005/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -1291,4 +1292,8 @@ This repo is mainly for personal practice, but feel free to explore and suggest 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/parmeetk2005/DSA/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/parmeetk2005/DSA/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
