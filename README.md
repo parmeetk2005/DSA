@@ -124,6 +124,7 @@ This repo is mainly for personal practice, but feel free to explore and suggest 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/parmeetk2005/DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/parmeetk2005/DSA/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/parmeetk2005/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/parmeetk2005/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/parmeetk2005/DSA/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/parmeetk2005/DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Recursion
@@ -160,6 +161,7 @@ This repo is mainly for personal practice, but feel free to explore and suggest 
 | [3838-weighted-word-mapping](https://github.com/parmeetk2005/DSA/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/parmeetk2005/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/parmeetk2005/DSA/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/parmeetk2005/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -833,6 +835,7 @@ This repo is mainly for personal practice, but feel free to explore and suggest 
 | [3875-construct-uniform-parity-array-i](https://github.com/parmeetk2005/DSA/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/parmeetk2005/DSA/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/parmeetk2005/DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/parmeetk2005/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
